@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mouli Sai Prasad Kottu | Python Backend Developer</title>
+<meta name="claude:search" content="Developer portfolio of Mouli Sai Prasad Kottu, a Python backend developer. It shows two Django REST Framework API projects with case studies, skills, internship, education and contact links. Dark design with a blue accent and a light mode.">
+<meta name="description" content="Python backend developer, 2027 graduate. Django REST Framework APIs, PostgreSQL, JWT.">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark;--bg:#0a0c10;--panel:#11141b;--ink:#eceef2;--mute:#9aa3b2;--line:#232936;--blue:#4d8dff;--btn:#2563eb;--str:#8fd3a8}
+:root[data-theme="light"]{color-scheme:light;--bg:#f7f8fa;--panel:#fff;--ink:#12151c;--mute:#515a6b;--line:#dde1e8;--blue:#1d5bd8;--str:#17713f}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark}}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 80px)}
+body{background:var(--bg);color:var(--ink);font:16px/1.65 Geist,Inter,system-ui,sans-serif}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+.wrap{width:min(1080px,100% - 40px);margin:auto}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:11;margin:12px auto;display:flex;align-items:center;gap:16px;padding:10px 16px;background:var(--panel);border:1px solid var(--line);border-radius:12px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+.logo{font-weight:600;border:1px solid var(--blue);border-radius:6px;padding:0 8px}
+#links{margin-left:auto;display:flex;gap:18px;font-size:14px}
+#links a{color:var(--mute);border-bottom:2px solid transparent}
+#links a.on{color:var(--ink);border-color:var(--blue)}
+button,.btn{font:inherit;font-size:14px;cursor:pointer;background:none;color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:8px 16px;transition:border-color .2s,transform .2s}
+button:hover,.btn:hover{border-color:var(--blue);transform:translateY(-1px)}
+.btn.main{background:var(--btn);border-color:var(--btn);color:#fff}
+#menu{display:none;margin-left:auto}
+h1{font-size:clamp(2.2rem,5.6vw,4rem);line-height:1.08;letter-spacing:-.035em;font-weight:600}
+h2{font-size:clamp(1.6rem,3.5vw,2.4rem);letter-spacing:-.025em;line-height:1.2;margin-bottom:24px}
+h3{font-size:1.05rem;margin-bottom:6px}
+p,li,.mute{color:var(--mute)}
+ul{padding-left:18px}
+section{padding:72px 0;border-bottom:1px solid var(--line)}
+.two{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.two>*{min-width:0}
+.hero{background:radial-gradient(circle at 80% 40%,rgba(77,141,255,.16),transparent 45%)}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.name{font-size:1.15rem;margin:20px 0 6px;color:var(--ink)}
+.box{border:1px solid var(--line);background:var(--panel);border-radius:12px;padding:20px}
+.flow{display:grid;gap:8px;text-align:center}
+.flow div{border:1px solid var(--line);border-radius:8px;padding:12px;background:var(--panel)}
+.flow div small{display:block;color:var(--mute)}
+.flow i{width:1px;height:18px;background:var(--blue);margin:-8px auto}
+.project{padding:40px 0;border-top:1px solid var(--line)}
+pre{font:13px/1.7 ui-monospace,Menlo,monospace;overflow-x:auto}
+pre b{color:var(--blue);font-weight:400}pre em{color:var(--str);font-style:normal}
+.tabs{display:flex;gap:8px;margin-bottom:14px}
+.tabs button[aria-pressed="true"]{border-color:var(--blue)}
+dl{display:grid;grid-template-columns:200px 1fr;border-top:1px solid var(--line)}
+dt,dd{padding:14px 0;border-bottom:1px solid var(--line)}dd{color:var(--mute)}
+.case{padding:40px 0 72px;max-width:760px}
+.case h2{margin-top:20px}.case h3{margin-top:32px}
+[hidden]{display:none!important}
+footer{padding:28px 0;font-size:14px}
+@media(max-width:780px){.two{grid-template-columns:1fr}#menu{display:block}nav{flex-wrap:wrap}#links{display:none;width:100%;flex-direction:column;order:5}#links.open{display:flex}dl{grid-template-columns:1fr}dt{border:0;padding-bottom:0}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<nav class="wrap" aria-label="Main">
+<a class="logo" href="#home" aria-label="Home">MS</a>
+<div id="links"><a href="#home">Home</a><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div>
+<button id="menu" aria-expanded="false">Menu</button>
+<button id="theme">Light mode</button>
+</nav>
+
+<main id="main" class="wrap">
+<section id="home" class="hero two">
+<div>
+<p>● Open to Backend Developer opportunities</p>
+<h1>Building reliable backends.<br>Solving real problems.</h1>
+<p class="name">Mouli Sai Prasad Kottu, Python Backend Developer and Software Developer</p>
+<p>I’m a Python backend developer and 2027 Computer Science graduate focused on building APIs, database-driven applications and reliable backend systems.</p>
+<div class="row"><a class="btn main" href="#projects">Explore my projects</a><a class="btn" href="https://github.com/Kottu-mouli" target="_blank" rel="noopener">GitHub</a><a class="btn" href="https://linkedin.com/in/mouli-sai-prasad-kottu/" target="_blank" rel="noopener">LinkedIn</a></div>
+</div>
+<div class="flow" aria-label="Request lifecycle"><div>Client<small>HTTP request with JWT</small></div><i></i><div>Django REST Framework<small>Routers, viewsets, serializers</small></div><i></i><div>Authentication and permissions<small>Who is asking, and what they may do</small></div><i></i><div>PostgreSQL<small>Relational data</small></div></div>
+</section>
+
+<section id="projects">
+<h2>Featured projects</h2>
+<article class="project two">
+<div><h2>Bookstore API</h2><p>A REST API for a bookstore, with communities and events. Built with Django REST Framework, JWT and PostgreSQL, deployed on Render.</p><ul><li>4 relational models and 20+ endpoints</li><li>Custom user model and moderator permissions</li><li>File uploads</li></ul><div class="row"><a class="btn main" href="#bookstore-api">Read case study</a><a class="btn" href="https://github.com/Kottu-mouli/bookstore-api" target="_blank" rel="noopener">Source code</a><a class="btn" href="https://bookstore-api-texa.onrender.com/api/" target="_blank" rel="noopener">Live API</a></div></div>
+<div class="box"><div class="tabs"><button data-t="0" aria-pressed="true">Stack</button><button data-t="1" aria-pressed="false">Features</button></div>
+<p>Project summary as JSON (not a live response)</p>
+<pre data-p="0">{
+  <b>"framework"</b>: <em>"Django REST Framework"</em>,
+  <b>"auth"</b>: <em>"JWT (simplejwt)"</em>,
+  <b>"database"</b>: <em>"PostgreSQL"</em>,
+  <b>"hosting"</b>: <em>"Render"</em>
+}</pre>
+<pre data-p="1" hidden>{
+  <b>"models"</b>: 4,
+  <b>"endpoints"</b>: <em>"20+"</em>,
+  <b>"routing"</b>: <em>"DefaultRouter"</em>,
+  <b>"permission"</b>: <em>"IsModeratorOrReadOnly"</em>
+}</pre></div>
+</article>
+<article class="project two">
+<div><h2>Todo Management API</h2><p>A task API where each user works with their own data. JWT login, role-based access, pagination and database indexing on PostgreSQL.</p><div class="row"><a class="btn main" href="#todo-api">Read case study</a><a class="btn" href="https://github.com/Kottu-mouli/todo-api" target="_blank" rel="noopener">Source code</a></div></div>
+<div class="flow"><div>Client</div><i></i><div>Django REST API</div><i></i><div>JWT authentication<small>Queryset filtered by user and role</small></div><i></i><div>PostgreSQL<small>Indexed; related rows joined with select_related</small></div></div>
+</article>
+</section>
+
+<section id="about" class="two">
+<h2>Developer mindset.<br>Continuous learning.</h2>
+<div><p>I study Computer Science and Business Systems, and my main strength is the backend: Python, Django, DRF, PostgreSQL and SQL.</p><p>I learn by building, then make sure I can explain each technical decision. I’m now adding React to work across the full stack, and I’m looking for a software development role where I can grow as a backend engineer.</p></div>
+</section>
+
+<section id="skills"><h2>Technical skills</h2>
+<dl><dt>Languages</dt><dd>Python, SQL</dd><dt>Backend</dt><dd>Django, Django REST Framework, REST APIs, JSON, JWT</dd><dt>Databases</dt><dd>PostgreSQL</dd><dt>Tools</dt><dd>Git, GitHub, Render</dd><dt>Data</dt><dd>NumPy, pandas, Matplotlib, Power BI, Tableau</dd></dl></section>
+
+<section id="experience" class="two">
+<div><h2>Experience</h2><div class="box"><h3>Full Stack Development with Python intern</h3><p>Datavalley India Pvt. Ltd.<br>May 5 to June 27, 2026</p></div></div>
+<div><h2>Education</h2><div class="box"><h3>B.Tech, Computer Science and Business Systems</h3><p>Swarnandhra College of Engineering &amp; Technology (JNTU Kakinada)<br>2023 to 2027, CGPA about 7.6</p></div></div>
+</section>
+
+<section id="contact"><h2>Let’s build something meaningful.</h2>
+<p>I’m currently seeking Python Backend Developer and Software Development opportunities.</p>
+<div class="row"><a class="btn main" href="mailto:moulisaiprasad31@gmail.com">moulisaiprasad31@gmail.com</a><button id="copy">Copy email</button><a class="btn" href="https://linkedin.com/in/mouli-sai-prasad-kottu/" target="_blank" rel="noopener">LinkedIn</a><a class="btn" href="https://github.com/Kottu-mouli" target="_blank" rel="noopener">GitHub</a></div></section>
+</main>
+
+<article id="bookstore-api" class="wrap case" hidden>
+<a href="#projects">← Back to projects</a><h2>Bookstore API case study</h2>
+<h3>Overview</h3><p>A Django REST Framework backend for books, communities and events, deployed on Render.</p>
+<h3>Problem</h3><p>An earlier AI-generated version did not work. The goal was a functional API whose every part I could explain.</p>
+<h3>My contribution</h3><p>I rebuilt the backend from scratch and handled the deployment.</p>
+<h3>Architecture</h3><p>Client → DRF DefaultRouter → viewsets and serializers → Django ORM → PostgreSQL.</p>
+<h3>Key features</h3><ul><li>JWT authentication with a custom AbstractUser</li><li>IsModeratorOrReadOnly permission</li><li>4 relational models, 20+ endpoints</li><li>File uploads, communities and events</li></ul>
+<h3>Technology decisions</h3><p>PostgreSQL through dj-database-url and psycopg2, simplejwt for tokens, DRF routers for consistent URLs.</p>
+<h3>Challenge and solution</h3><p>The project began on SQLite. I moved it to PostgreSQL by updating the settings and database configuration.</p>
+<h3>Source and demo</h3><div class="row"><a class="btn" href="https://github.com/Kottu-mouli/bookstore-api" target="_blank" rel="noopener">GitHub</a><a class="btn" href="https://bookstore-api-texa.onrender.com/api/" target="_blank" rel="noopener">Live API</a></div>
+</article>
+
+<article id="todo-api" class="wrap case" hidden>
+<a href="#projects">← Back to projects</a><h2>Todo Management API case study</h2>
+<h3>Overview</h3><p>A task management REST API built with Django, DRF and PostgreSQL, deployed on Render.</p>
+<h3>Problem</h3><p>Users need to manage tasks without seeing data they are not allowed to see.</p>
+<h3>My contribution</h3><p>I built the API and deployed it, with a first version ready in 48 hours.</p>
+<h3>Architecture</h3><p>Client → Django REST API → JWT authentication → filtered queryset → PostgreSQL.</p>
+<h3>Key features</h3><ul><li>JWT authentication</li><li>Role-based authorization</li><li>Pagination</li></ul>
+<h3>Technology decisions</h3><p>Queryset filtering for authorization, select_related to avoid N+1 queries, and database indexes for lookups.</p>
+<h3>Source</h3><div class="row"><a class="btn" href="https://github.com/Kottu-mouli/todo-api" target="_blank" rel="noopener">GitHub</a></div>
+</article>
+
+<footer class="wrap mute">Mouli Sai Prasad Kottu, 2027</footer>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],root=document.documentElement;
+function theme(t){root.dataset.theme=t;$('#theme').textContent=t==='light'?'Dark mode':'Light mode'}
+let t='dark';try{t=localStorage.getItem('t')||t}catch(e){}theme(t);
+$('#theme').onclick=()=>{const n=root.dataset.theme==='light'?'dark':'light';theme(n);try{localStorage.setItem('t',n)}catch(e){}};
+$('#menu').onclick=()=>$('#menu').setAttribute('aria-expanded',$('#links').classList.toggle('open'));
+$$('#links a').forEach(a=>a.onclick=()=>{$('#links').classList.remove('open');$('#menu').setAttribute('aria-expanded',false)});
+function route(){const h=location.hash.slice(1),c=h==='bookstore-api'||h==='todo-api';
+$('#main').hidden=c;$$('.case').forEach(e=>e.hidden=e.id!==h);
+if(c)scrollTo({top:0,behavior:'instant'});else if(h){const e=document.getElementById(h);e&&e.scrollIntoView()}spy()}
+function spy(){let id='home';$$('#main section').forEach(s=>{if(s.getBoundingClientRect().top<innerHeight*.4)id=s.id});
+if(innerHeight+scrollY>=document.body.scrollHeight-4)id='contact';
+if($('#main').hidden)id='projects';
+$$('#links a').forEach(a=>a.classList.toggle('on',a.hash==='#'+id))}
+addEventListener('hashchange',route);addEventListener('scroll',spy,{passive:true});route();
+$$('.tabs button').forEach(b=>b.onclick=()=>{$$('.tabs button').forEach(x=>x.setAttribute('aria-pressed',x===b));$$('pre[data-p]').forEach(p=>p.hidden=p.dataset.p!==b.dataset.t)});
+$('#copy').onclick=async e=>{const b=e.target;try{await navigator.clipboard.writeText('moulisaiprasad31@gmail.com');b.textContent='Email copied'}catch(x){b.textContent='Copy failed, select the address'}};
+</script>
+</body>
+</html>
